@@ -1,0 +1,25 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+class Alerta {
+- id: Long
+- clima: Clima
+- motivo: String
+
+}
+
+class Clima  {
+- id : Long
+- fecha: LocalDateTime
+- ubicacion: Ubicacion
+- humedad: double
+- temperatura: double
+}
+
+class Ubicacion {
+- id: Long
+- nombre: String
+}
+Clima  <-- Alerta
+Clima --> Ubicacion
+@enduml
